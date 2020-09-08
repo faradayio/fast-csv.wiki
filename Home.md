@@ -1,1 +1,1 @@
-Welcome to the fast-csv wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the fast-csv wiki __BY: MOHAMMED ISRAIL__
